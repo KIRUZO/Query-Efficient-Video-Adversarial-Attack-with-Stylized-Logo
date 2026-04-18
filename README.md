@@ -1,7 +1,5 @@
 # Query-Efficient Video Adversarial Attack with Stylized Logo
 
-Refactored repository for **Stylized Logo Attack (SLA)**, rebuilt from the manuscript source in this directory. This version rewrites the codebase into a clearer SLA-first structure while preserving reusable design ideas from the reference implementation repository cited at the end.
-
 ![SLA overview](assets/figures/SLA_Overview.png)
 *Figure 1. Architecture of SLA, including Style Reference Selection, RL-based Logo Style Transfer, and Perturbation Optimization.*
 
