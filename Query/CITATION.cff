@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "SLA: Query-Efficient Video Adversarial Attack with Stylized Logo"
+message: "If you use this repository, please cite the SLA manuscript, the LogoStyleFool paper, and acknowledge the reference implementation repository."
+type: software
+authors:
+  - family-names: Tang
+    given-names: Duoxun
+  - family-names: Cao
+    given-names: Yuxin
+  - family-names: Xiao
+    given-names: Xi
+repository-code: "https://github.com/ziyuzhao-zzy/LogoStyleFool"

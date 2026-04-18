@@ -1,0 +1,41 @@
+experiment:
+  seed: 7
+  device: cuda
+  output_dir: outputs
+
+attack:
+  targeted: false
+  target_label: null
+  query_budget: 30000
+
+stage1:
+  num_style_refs: 5
+  canvas_size: [16, 16]
+  step_size: 0.1
+  iterations: 1500
+  square_init: 0.8
+  square_final: 0.15
+
+stage2:
+  steps: 60
+  batch_size: 48
+  learning_rate: 0.05
+  sigma_area: 0.004
+  tau_distance: 0.2
+  position_stride: 4
+  scale_candidates: [0.75, 0.8125, 0.875, 0.9375, 1.0]
+  logo_limit: 80
+
+stage3:
+  enabled: true
+  max_iters: 6000
+  step_size: 0.2
+  epsilon: 0.2
+  p_init: 0.8
+  p_final: 0.1
+
+assets:
+  logo_dir: assets/logos
+
+stylizer:
+  name: moment_matching
