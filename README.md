@@ -224,7 +224,5 @@ If you use this repository, cite both the SLA manuscript and the cited reference
 ```
 
 Reference repository:
-
 - `https://github.com/ziyuzhao-zzy/LogoStyleFool`
-
 Structured references are also provided in `docs/references.bib` and `CITATION.cff`.
