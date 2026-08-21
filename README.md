@@ -1,4 +1,4 @@
-# Query-Efficient Video Adversarial Attack with Stylized Logo
+# Query-Efficient Video Adversarial Attack with Stylized Logo on Service Computing
 
 ![SLA overview](assets/figures/SLA_Overview.png)
 *Figure 1. Architecture of SLA, including Style Reference Selection, RL-based Logo Style Transfer, and Perturbation Optimization.*
