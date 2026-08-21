@@ -205,12 +205,17 @@ What remains model-specific:
 If you use this repository, cite both the SLA manuscript and the cited reference repository and paper below.
 
 ```bibtex
-@article{tang2024query,
-  title={Query-Efficient Video Adversarial Attack with Stylized Logo},
+@ARTICLE{11571000,
   author={Tang, Duoxun and Cao, Yuxin and Xiao, Xi and Wang, Derui and Wen, Sheng and Zhu, Tianqing},
-  journal={arXiv preprint arXiv:2408.12099},
-  year={2024}
-}
+  journal={IEEE Transactions on Dependable and Secure Computing}, 
+  title={Query-Efficient Video Adversarial Attack with Stylized Logo on Service Computing}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-14},
+  keywords={Videos;Modeling;Service level agreements;Optimization;Watermarking;Conferences;Cleaning;Computers;Kinetic theory;Computer vision;Video adversarial attacks;style transfer;video classification systems},
+  doi={10.1109/TDSC.2026.3705579}}
+
 
 @inproceedings{cao2024logostylefool,
   title={Logostylefool: Vitiating video recognition systems via logo style transfer},
